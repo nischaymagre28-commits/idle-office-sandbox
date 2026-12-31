@@ -4,10 +4,9 @@ A lightweight HTML5/Canvas idle office tycoon sandbox game wrapped into a pure o
 
 ## Download APK
 
-Download the latest signed APK directly from the [Releases](https://github.com/nischaymagre28-commits/idle-office-sandbox/releases) page:
+Download the latest signed APK directly from GitHub:
 
-- **Version:** `v1.0.0`
-- **File:** `OfficeTycoonSandbox.apk` (~21 KB)
+- **[Download OfficeTycoonSandbox.apk (v1.0.0)](https://github.com/nischaymagre28-commits/idle-office-sandbox/raw/main/releases/OfficeTycoonSandbox.apk)** (~21 KB)
 - **Compatibility:** Android 8.0+ (`minSdkVersion 26`, `targetSdkVersion 35`)
 
 ## Project Structure
