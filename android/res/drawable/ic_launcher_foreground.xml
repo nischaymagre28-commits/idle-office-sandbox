@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Isometric office building base -->
+    <path
+        android:fillColor="#334155"
+        android:pathData="M54,28 L82,42 L54,56 L26,42 Z" />
+    <path
+        android:fillColor="#0284c7"
+        android:pathData="M26,42 L54,56 L54,82 L26,68 Z" />
+    <path
+        android:fillColor="#0369a1"
+        android:pathData="M54,56 L82,42 L82,68 L54,82 Z" />
+    <!-- Top floor highlight -->
+    <path
+        android:fillColor="#38bdf8"
+        android:pathData="M54,28 L82,42 L54,56 L26,42 Z" />
+    <!-- Windows left -->
+    <path
+        android:fillColor="#e0f2fe"
+        android:pathData="M32,50 L39,53.5 L39,59 L32,55.5 Z M43,55.5 L50,59 L50,64.5 L43,61 Z M32,60 L39,63.5 L39,69 L32,65.5 Z M43,65.5 L50,69 L50,74.5 L43,71 Z" />
+    <!-- Windows right -->
+    <path
+        android:fillColor="#bae6fd"
+        android:pathData="M58,59 L65,55.5 L65,61 L58,64.5 Z M69,53.5 L76,50 L76,55.5 L69,59 Z M58,69 L65,65.5 L65,71 L58,74.5 Z M69,63.5 L76,60 L76,65.5 L69,69 Z" />
+    <!-- Coin badge -->
+    <path
+        android:fillColor="#facc15"
+        android:pathData="M54,36 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+</vector>

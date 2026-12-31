@@ -1,0 +1,6 @@
+android/build/
+android/debug.keystore
+android/*.apk
+*.keystore
+*.jks
+.DS_Store

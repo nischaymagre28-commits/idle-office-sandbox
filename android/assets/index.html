@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <title>Office Tycoon Sandbox</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="hud">
+      <div class="pill">LV <span id="lv">20</span></div>
+      <div class="pill">Cash: <span id="cash">12.08M</span> <small id="rate">(+0/s)</small></div>
+      <div class="pill">Coins: <span id="coins">999999</span></div>
+      <div class="pill">Gems: <span id="gems">999999</span></div>
+      <button id="maxBtn" type="button">MAX ALL</button>
+    </header>
+
+    <canvas id="scene"></canvas>
+
+    <section id="drawer" class="drawer hidden">
+      <div class="drawer-head">
+        <strong id="drawerTitle">Office</strong>
+        <button id="closeDrawer" type="button">✕</button>
+      </div>
+      <div id="drawerBody"></div>
+    </section>
+
+    <nav class="dock" aria-label="Game Sections">
+      <button data-tab="shop">Shop</button>
+      <button data-tab="build">Build</button>
+      <button data-tab="office" class="active">Office</button>
+      <button data-tab="managers">Managers</button>
+      <button data-tab="invest">Invest</button>
+    </nav>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
